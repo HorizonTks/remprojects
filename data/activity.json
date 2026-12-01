@@ -287,6 +287,13 @@
    "actor": "Muse (Friday reconciliation)",
    "summary": "Submittable re-read 2026-11-27 (signed in as Remy.r.miller@outlook.com): Active 2 (Nearer to the Vast, Image Journal, In-Progress; Remy Miller 5, The New Yorker, Received), Declined 36, Accepted 0. Unchanged since the 2026-11-20 read. No submission outcome in either inbox this week: no reply from Haven Spec to the 2026-11-18 query, nothing from Braided Way or Beneath Ceaseless Skies. Last_verified moved to 2026-11-27 on the six records re-read.",
    "ref": "data/submissions.json"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "heart-of-it-all-submitted-podcastle",
+   "actor": "Robert (directed); Muse (recorded)",
+   "summary": "'The Heart of it All' (2,132 words) has a confirmed submission at PodCastle (Escape Artists). The Adventitious submission on 2026-12-01 was lost when the 300-submission cap filled at 10:28 AM while the form waited on a file-upload approval; no submission was recorded there. Robert directed the same day that the piece be matched elsewhere and submitted immediately; it went to PodCastle via Moksha at 5:17 PM ET, confirmed, in progress, queue position 461, response aimed within 90 days. A Library record and a Ledger entry were added; the piece is no longer unplaced.",
+   "ref": "data/works.json: the-heart-of-it-all; data/submissions.json: heart-of-it-all-podcastle"
   }
  ],
  "schema_version": 1
