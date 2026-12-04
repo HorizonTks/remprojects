@@ -294,6 +294,41 @@
    "actor": "Robert (directed); Muse (recorded)",
    "summary": "'The Heart of it All' (2,132 words) has a confirmed submission at PodCastle (Escape Artists). The Adventitious submission on 2026-12-01 was lost when the 300-submission cap filled at 10:28 AM while the form waited on a file-upload approval; no submission was recorded there. Robert directed the same day that the piece be matched elsewhere and submitted immediately; it went to PodCastle via Moksha at 5:17 PM ET, confirmed, in progress, queue position 461, response aimed within 90 days. A Library record and a Ledger entry were added; the piece is no longer unplaced.",
    "ref": "data/works.json: the-heart-of-it-all; data/submissions.json: heart-of-it-all-podcastle"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "submission-declined",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "Five poems to Amethyst Review, submitted 2026-12-01, declined 2026-12-02 by editor Sarah Law, with a pointer to the submission guidelines for future reference. Ledger record added; closed, the poems are free to send elsewhere.",
+   "ref": "data/submissions.json: five-poems-amethyst-review"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "submission-declined",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "'Morning and Me' (submitted as 'Both Sides at Once') to ONE ART, submitted 2026-12-01, passed on 2026-12-02 by editor Mark Danowsky, with a kind, prompt note. Ledger record added; closed, the poem is free to send elsewhere.",
+   "ref": "data/submissions.json: morning-and-me-one-art"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "submission-not-selected",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "Greystone (Season I pilot) was not selected as a Quarter-Finalist in the ISA Great Pitch; the list was announced 2026-12-03 and Greystone does not appear on it (Robert checked the list himself 2026-12-03; Muse re-checked the published list 2026-12-04). Ledger record closed.",
+   "ref": "data/submissions.json: greystone-isa-great-pitch"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "submittable-reverification",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "Submittable re-read 2026-12-04 (signed in as Remy.r.miller@outlook.com; a Cloudflare check had to be cleared first): Active 2 (Nearer to the Vast, Image Journal, In-Progress; Remy Miller 5, The New Yorker, Received), Declined 36, Accepted 0. Unchanged since the 2026-11-20 and 2026-11-27 reads. Last_verified moved to 2026-12-04 on the two Active records.",
+   "ref": "data/submissions.json"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "friday-reconciliation",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "Friday reconciliation completed. Both inboxes read for the past seven days: the two Dec 1 submissions were both decided Dec 2, Amethyst Review declined the five-poem packet and ONE ART passed on Morning and Me (submitted as Both Sides at Once); both are now in the Ledger, closed. Greystone was not selected as a Quarter-Finalist in the ISA Great Pitch; the list was announced Dec 3 and Greystone does not appear on it. No reply from Haven Spec to the Nov 18 query (16 days), nothing from Braided Way or Beneath Ceaseless Skies; the Hoyt Scary Tale Tours deadline passed Dec 1 with no winners announced yet. Submittable re-read: Active 2, Declined 36, Accepted 0, unchanged. Calendar: no project sessions posted for the past week; week ahead holds Reclaiming AI Redux Dec 7 and Etsy? Dec 11. The Ledger now holds 31 records.",
+   "ref": "data/submissions.json; data/activity.json"
   }
  ],
  "schema_version": 1
