@@ -329,6 +329,20 @@
    "actor": "Muse (Friday reconciliation)",
    "summary": "Friday reconciliation completed. Both inboxes read for the past seven days: the two Dec 1 submissions were both decided Dec 2, Amethyst Review declined the five-poem packet and ONE ART passed on Morning and Me (submitted as Both Sides at Once); both are now in the Ledger, closed. Greystone was not selected as a Quarter-Finalist in the ISA Great Pitch; the list was announced Dec 3 and Greystone does not appear on it. No reply from Haven Spec to the Nov 18 query (16 days), nothing from Braided Way or Beneath Ceaseless Skies; the Hoyt Scary Tale Tours deadline passed Dec 1 with no winners announced yet. Submittable re-read: Active 2, Declined 36, Accepted 0, unchanged. Calendar: no project sessions posted for the past week; week ahead holds Reclaiming AI Redux Dec 7 and Etsy? Dec 11. The Ledger now holds 31 records.",
    "ref": "data/submissions.json; data/activity.json"
+},
+{
+   "date": "2026-12-10",
+   "type": "submission-status-check",
+   "actor": "Muse (scheduled check)",
+   "summary": "Uncharted reminder check 2026-12-10: 'Inheritor' at Haven Spec (submitted 2026-08-22) re-verified from RRemyMiller@outlook.com (inbox, junk, and ___In Progress folder read 2026-12-10). No decision found and no reply to the 2026-11-18 follow-up query. Still awaiting decision; no acceptance, so the Uncharted entry remains on the table.",
+   "ref": "data/submissions.json: inheritor-haven-spec"
+},
+{
+   "date": "2026-12-10",
+   "type": "submission-status-check",
+   "actor": "Muse (scheduled check)",
+   "summary": "Uncharted reminder check 2026-12-10: 'Inheritor' at Three-Lobed Burning Eye (submitted 2026-09-03, Moksha confirmation) re-verified from RRemyMiller@outlook.com (inbox, junk, and ___In Progress folder read 2026-12-10). No decision found. Still awaiting decision; no acceptance, so the Uncharted entry remains on the table.",
+   "ref": "data/submissions.json: inheritor-three-lobed-burning-eye"
   }
  ],
  "schema_version": 1
