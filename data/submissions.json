@@ -15,12 +15,12 @@
    "work_title": "The Inheritor",
    "market": "Haven Spec",
    "market_type": "Journal",
-   "status": "Submitted, awaiting decision. Follow-up query sent 2026-11-18 to editor@havenspec.com (address supplied by Robert); awaiting reply.",
+   "status": "Submitted, awaiting decision. Follow-up query sent 2026-11-18 to editor@havenspec.com (address supplied by Robert); no reply as of 2026-12-10.",
    "date_submitted": "2026-08-22",
-   "next_action": "Await Haven Spec's reply to the 2026-11-18 query. Acceptance here takes the Uncharted entry off the table.",
+   "next_action": "Await Haven Spec's reply to the 2026-11-18 query. Acceptance here takes the Uncharted entry off the table; Uncharted target submission 2026-12-12 proceeds unless an acceptance arrives first.",
    "provenance": "Verified",
-   "source": "Submission audit against Submittable active list, 2026-10-21",
-   "last_verified": "2026-11-18"
+   "source": "Mailbox check 2026-12-10 (RRemyMiller@outlook.com inbox, junk, and ___In Progress folder): no decision and no reply to the 2026-11-18 query found",
+   "last_verified": "2026-12-10"
   },
   {
    "id": "inheritor-three-lobed-burning-eye",
@@ -30,10 +30,10 @@
    "market_type": "Journal",
    "status": "Submitted, awaiting decision.",
    "date_submitted": "2026-09-03",
-   "next_action": "Await decision. Acceptance here takes the Uncharted entry off the table.",
+   "next_action": "Await decision. Acceptance here takes the Uncharted entry off the table; Uncharted target submission 2026-12-12 proceeds unless an acceptance arrives first.",
    "provenance": "Verified",
-   "source": "Submission audit, 2026-10-21",
-   "last_verified": "2026-10-21"
+   "source": "Mailbox check 2026-12-10 (RRemyMiller@outlook.com inbox, junk, and ___In Progress folder): no decision found; Moksha confirmation 2026-09-03 still the latest word",
+   "last_verified": "2026-12-10"
   },
   {
    "id": "inheritor-uncharted-excerpt-prize",
