@@ -364,7 +364,14 @@
     "actor": "Muse (Friday reconciliation)",
     "summary": "Friday reconciliation completed. Both inboxes read for the past seven days: no publisher decision arrived. The Dec 9 McSweeney's submission of 'From Hanger Intimacy to Hosiery Oblivion' is now in the Ledger, awaiting decision. No reply from Haven Spec to the Nov 18 query (23 days) and no decision from Three-Lobed Burning Eye, so the Uncharted entry remains on the table for its Dec 12 target; nothing from Braided Way, Beneath Ceaseless Skies, PodCastle, or Android Press. Submittable re-read: Active 2, Declined 36, Accepted 0, unchanged. Calendar: Etsy? posted Dec 11 and again Dec 18. The Ledger now holds 32 records.",
     "ref": "data/submissions.json; data/activity.json"
-   }
+   },
+  {
+   "date": "2026-12-12",
+   "type": "submission-confirmed",
+   "actor": "Muse (Creative Writing Contests thread)",
+   "summary": "'Inheritor', original text only as the opening of GREYSTONE, submitted to the 2026 Uncharted Magazine Novel Excerpt Prize and confirmed 2026-12-12 at 1:27 PM EST. Submittable submission ID 56043768, status Received; $20 entry fee paid with Robert's approval. Mailbox rechecked first: no Haven Spec or Three-Lobed Burning Eye decision. Ledger record updated from staged to submitted, awaiting decision.",
+   "ref": "data/submissions.json: inheritor-uncharted-excerpt-prize"
+  }
  ],
  "schema_version": 1
 }
