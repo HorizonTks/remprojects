@@ -15,12 +15,12 @@
    "work_title": "The Inheritor",
    "market": "Haven Spec",
    "market_type": "Journal",
-   "status": "Submitted, awaiting decision. Follow-up query sent 2026-11-18 to editor@havenspec.com (address supplied by Robert); no reply as of 2026-12-10.",
+   "status": "Submitted, awaiting decision. Follow-up query sent 2026-11-18 to editor@havenspec.com (address supplied by Robert); no reply as of 2026-12-12.",
    "date_submitted": "2026-08-22",
-   "next_action": "Await Haven Spec's reply to the 2026-11-18 query. Acceptance here takes the Uncharted entry off the table; Uncharted target submission 2026-12-12 proceeds unless an acceptance arrives first.",
+   "next_action": "Await Haven Spec's reply to the 2026-11-18 query. The Uncharted entry was submitted 2026-12-12 with simultaneous submissions disclosed; if Haven Spec accepts, notify Uncharted promptly.",
    "provenance": "Verified",
-   "source": "Mailbox check 2026-12-10 (RRemyMiller@outlook.com inbox, junk, and ___In Progress folder): no decision and no reply to the 2026-11-18 query found",
-   "last_verified": "2026-12-10"
+   "source": "Mailbox recheck 2026-12-12 before the Uncharted submission: no Haven Spec decision and no reply to the 2026-11-18 query found",
+   "last_verified": "2026-12-12"
   },
   {
    "id": "inheritor-three-lobed-burning-eye",
@@ -30,10 +30,10 @@
    "market_type": "Journal",
    "status": "Submitted, awaiting decision.",
    "date_submitted": "2026-09-03",
-   "next_action": "Await decision. Acceptance here takes the Uncharted entry off the table; Uncharted target submission 2026-12-12 proceeds unless an acceptance arrives first.",
+   "next_action": "Await decision. The Uncharted entry was submitted 2026-12-12 with simultaneous submissions disclosed; if Three-Lobed Burning Eye accepts, notify Uncharted promptly.",
    "provenance": "Verified",
-   "source": "Mailbox check 2026-12-10 (RRemyMiller@outlook.com inbox, junk, and ___In Progress folder): no decision found; Moksha confirmation 2026-09-03 still the latest word",
-   "last_verified": "2026-12-10"
+   "source": "Mailbox recheck 2026-12-12 before the Uncharted submission: no decision found; Moksha confirmation 2026-09-03 still the latest word",
+   "last_verified": "2026-12-12"
   },
   {
    "id": "inheritor-uncharted-excerpt-prize",
@@ -41,12 +41,12 @@
    "work_title": "The Inheritor (as the opening of Greystone Book I: Dorian)",
    "market": "Uncharted Magazine Novel Excerpt Prize",
    "market_type": "Contest",
-   "status": "Staged, not yet submitted. Target submission 2026-12-12 ahead of the 2026-12-13 deadline. Entry fee $20; three co-winners at $1,000.",
+   "status": "Submitted 2026-12-12, awaiting decision. Submittable status Received; submission ID 56043768. Original text only, presented as the opening of GREYSTONE. Entry fee $20 paid with Robert's approval; three co-winners at $1,000.",
    "date_submitted": "2026-12-12",
-   "next_action": "Reminder fires 2026-12-10: check Haven Spec and Three-Lobed Burning Eye first, present the staged cover letter for review, submit only on Robert's explicit approval. Fee $20 requires his payment approval.",
+   "next_action": "Await Uncharted's decision. Simultaneous submissions at Haven Spec and Three-Lobed Burning Eye were disclosed in the cover letter; if either accepts, notify Uncharted promptly.",
    "provenance": "Verified",
-   "source": "Prize page verified 2026-10-22 and re-verified 2026-11-13; plan restored by Robert's ruling 2026-11-13",
-   "last_verified": "2026-11-13"
+   "source": "Submittable success screen and My Submissions, 2026-12-12 1:27 PM EST: 'You successfully submitted to 2026 Uncharted Magazine Novel Excerpt Prize | Judged by Liz Shipton | $3000 Awarded!'; submission ID 56043768, status Received. Cover letter approved by Robert 2026-12-11; $20 fee and submit-as-staged approved 2026-12-12; genre labels Science Fiction & Fantasy plus Thriller & Mystery (Horror)",
+   "last_verified": "2026-12-12"
   },
   {
    "id": "anatomy-of-silence-bcs",
