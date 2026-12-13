@@ -371,6 +371,13 @@
    "actor": "Muse (Creative Writing Contests thread)",
    "summary": "'Inheritor', original text only as the opening of GREYSTONE, submitted to the 2026 Uncharted Magazine Novel Excerpt Prize and confirmed 2026-12-12 at 1:27 PM EST. Submittable submission ID 56043768, status Received; $20 entry fee paid with Robert's approval. Mailbox rechecked first: no Haven Spec or Three-Lobed Burning Eye decision. Ledger record updated from staged to submitted, awaiting decision.",
    "ref": "data/submissions.json: inheritor-uncharted-excerpt-prize"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "submission-confirmed",
+   "actor": "Muse (Creative Writing Contests thread)",
+   "summary": "'The Widow's Gift' submitted to the Secret Horror 2026 Contest and confirmed 2026-12-13 at 3:22 PM EST. Submittable submission reference 0661, ID 56050983, status Received; no fee. Rehearsal ran 2026-12-12, staged draft verified intact, Terms of Use box rechecked, and Robert gave his final go before Submit was pressed once. Both staged December submissions are now complete; the new-submissions pause until after 2027-01-01 stands.",
+   "ref": "data/submissions.json: widows-gift-secret-horror"
   }
  ],
  "schema_version": 1
