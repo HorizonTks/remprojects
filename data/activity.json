@@ -378,6 +378,41 @@
    "actor": "Muse (Creative Writing Contests thread)",
    "summary": "'The Widow's Gift' submitted to the Secret Horror 2026 Contest and confirmed 2026-12-13 at 3:22 PM EST. Submittable submission reference 0661, ID 56050983, status Received; no fee. Rehearsal ran 2026-12-12, staged draft verified intact, Terms of Use box rechecked, and Robert gave his final go before Submit was pressed once. Both staged December submissions are now complete; the new-submissions pause until after 2027-01-01 stands.",
    "ref": "data/submissions.json: widows-gift-secret-horror"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "submission-declined",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "'The Anatomy of Silence' declined by Beneath Ceaseless Skies; editor Scott H. Andrews' email arrived 2026-12-14 and was read in full in Outlook Deleted Items during this reconciliation. The sense of detail was vivid, the voice did not quite work for him. Ledger record closed; the piece is free to send elsewhere after Robert's direction.",
+   "ref": "data/submissions.json: anatomy-of-silence-bcs"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "submission-declined",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "'The Widow's Gift' at Secret Horror is Declined on Submittable (reference 0661, ID 56050983, submitted 2026-12-13; no decline date shown in the list), verified in My Submissions 2026-12-18. Ledger record closed; no fee had been paid.",
+   "ref": "data/submissions.json: widows-gift-secret-horror"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "submission-declined",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "'From Hanger Intimacy to Hosiery Oblivion' declined by McSweeney's Internet Tendency; Christopher Monks' email arrived 2026-12-11 and was read in full in Outlook Deleted Items during this reconciliation, correcting the Ledger, which still showed it awaiting decision. Points in Case stands as the named next paid target if Robert sends it out again.",
+   "ref": "data/submissions.json: hanger-intimacy-mcsweeneys"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "submittable-reverification",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "Submittable re-read 2026-12-18: Active 3 (Inheritor at Uncharted, Received; Nearer to the Vast at Image Journal, In-Progress; Remy Miller 5 at The New Yorker, Received), Declined 37, Accepted 0, 40 total. Last_verified moved to 2026-12-18 on the three Active records.",
+   "ref": "data/submissions.json"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "friday-reconciliation",
+   "actor": "Muse (Friday reconciliation)",
+   "summary": "Friday reconciliation completed. Both inboxes read for the past seven days, Deleted Items included: three declines verified and ledgered (McSweeney's Dec 11, Beneath Ceaseless Skies Dec 14, Secret Horror on Submittable). No other publisher decision arrived; nothing from Braided Way (query due about Dec 21), Haven Spec, Three-Lobed Burning Eye, PodCastle, or Android Press. Gmail carried no publisher mail. The nine tracker-reported records no longer carry a 2026-08-14 last_verified; that queue is cleared. Hoyt judging deadline Dec 1 has passed with no outcome in mail, left untouched as unverified. Calendar ahead: Post LI Article Dec 24, Etsy? Dec 25. The Ledger holds 33 records.",
+   "ref": "data/submissions.json; data/activity.json"
   }
  ],
  "schema_version": 1
