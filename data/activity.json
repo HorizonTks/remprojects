@@ -413,6 +413,13 @@
    "actor": "Muse (Friday reconciliation)",
    "summary": "Friday reconciliation completed. Both inboxes read for the past seven days, Deleted Items included: three declines verified and ledgered (McSweeney's Dec 11, Beneath Ceaseless Skies Dec 14, Secret Horror on Submittable). No other publisher decision arrived; nothing from Braided Way (query due about Dec 21), Haven Spec, Three-Lobed Burning Eye, PodCastle, or Android Press. Gmail carried no publisher mail. The nine tracker-reported records no longer carry a 2026-08-14 last_verified; that queue is cleared. Hoyt judging deadline Dec 1 has passed with no outcome in mail, left untouched as unverified. Calendar ahead: Post LI Article Dec 24, Etsy? Dec 25. The Ledger holds 33 records.",
    "ref": "data/submissions.json; data/activity.json"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "submission-outcome-checked",
+   "actor": "Muse (scheduled check)",
+   "summary": "Checked the literary Outlook mailbox (RRemyMiller@outlook.com, which holds the 2026-10-21 sent packet from Remy.R.Miller@outlook.com) inbox, Junk, Deleted Items, and Archive, plus robert@horizontks.com inbox, Junk, and Deleted Items, for BraidedWay.submissions@gmail.com, Laura Weldon, and Braided Way: no reply found as of 2026-12-21. Two-month query window is open; status query offered to Robert, awaiting his approval; nothing sent to the journal.",
+   "ref": "braided-way-three-poems"
   }
  ],
  "schema_version": 1
