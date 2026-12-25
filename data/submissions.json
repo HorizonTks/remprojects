@@ -45,8 +45,8 @@
    "date_submitted": "2026-12-12",
    "next_action": "Await Uncharted's decision. Simultaneous submissions at Haven Spec and Three-Lobed Burning Eye were disclosed in the cover letter; if either accepts, notify Uncharted promptly.",
    "provenance": "Verified",
-   "source": "Submittable success screen and My Submissions, 2026-12-12 1:27 PM EST: 'You successfully submitted to 2026 Uncharted Magazine Novel Excerpt Prize | Judged by Liz Shipton | $3000 Awarded!'; submission ID 56043768, status Received. Cover letter approved by Robert 2026-12-11; $20 fee and submit-as-staged approved 2026-12-12; genre labels Science Fiction & Fantasy plus Thriller & Mystery (Horror); Submittable Active list re-read 2026-12-18, still Received",
-   "last_verified": "2026-12-18"
+   "source": "Submittable success screen and My Submissions, 2026-12-12 1:27 PM EST: 'You successfully submitted to 2026 Uncharted Magazine Novel Excerpt Prize | Judged by Liz Shipton | $3000 Awarded!'; submission ID 56043768, status Received. Cover letter approved by Robert 2026-12-11; $20 fee and submit-as-staged approved 2026-12-12; genre labels Science Fiction & Fantasy plus Thriller & Mystery (Horror); Submittable Active list re-read 2026-12-18 and 2026-12-25, still Received",
+   "last_verified": "2026-12-25"
   },
   {
    "id": "anatomy-of-silence-bcs",
@@ -305,8 +305,8 @@
    "date_submitted": "2026-08-04",
    "next_action": "Await decision.",
    "provenance": "Verified",
-   "source": "Submittable Active list read 2026-12-11; Submittable Active list re-read 2026-12-18, still In-Progress",
-   "last_verified": "2026-12-18"
+   "source": "Submittable Active list read 2026-12-11; Submittable Active list re-read 2026-12-18 and 2026-12-25, still In-Progress",
+   "last_verified": "2026-12-25"
   },
   {
    "id": "tracker-entangled-in-love-poetry",
@@ -331,8 +331,8 @@
    "date_submitted": "2025-08-02",
    "next_action": "Await decision.",
    "provenance": "Verified",
-   "source": "Submittable Active list read 2026-12-11; Submittable Active list re-read 2026-12-18, still Received",
-   "last_verified": "2026-12-18"
+   "source": "Submittable Active list read 2026-12-11; Submittable Active list re-read 2026-12-18 and 2026-12-25, still Received",
+   "last_verified": "2026-12-25"
   },
   {
    "id": "tracker-myth-rotting-horizon-sun",
@@ -437,6 +437,19 @@
    "provenance": "Verified",
    "source": "Submittable My Submissions read 2026-12-18: Active 3, Declined 37, Accepted 0; reference 0661 (The Widow's Gift, submitted 2026-12-13, ID 56050983) appears in Declined. Original confirmation 2026-12-13 3:22 PM EST, status then Received.",
    "last_verified": "2026-12-18"
-  }
+  },
+   {
+    "id": "greystone-isa-allegory-pitch",
+    "work_id": "greystone-book-1-dorian",
+    "work_title": "Greystone: Dorian (Season I pilot, screen property)",
+    "market": "ISA Allegory Pitch Competition",
+    "market_type": "Screen contest",
+    "status": "Submitted 2026-12-23, awaiting decision. Television One-hour Pilot, Drama/Horror; pitch entry $0; materials submitted: logline, draft, video. Winners announced 2027-01-27.",
+    "date_submitted": "2026-12-23",
+    "next_action": "Await the winners announcement on 2027-01-27. Keep the ISA-linked public trailer up untouched at least until then. Winners pitch live in Los Angeles on 2027-02-06; travel not included.",
+    "provenance": "Verified",
+    "source": "ISA submission receipt email from Notifications@networkisa.org received 2026-12-23 1:59 PM EST, read in full in Outlook Deleted Items 2026-12-25: Greystone: Dorian to Allegory Pitch Competition, Pitch Entry $0, ISA Registration Code CST-AP4332-0557, materials logline, draft, video",
+    "last_verified": "2026-12-25"
+   }
  ]
 }
