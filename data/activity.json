@@ -441,7 +441,21 @@
     "actor": "Muse (Friday reconciliation)",
     "summary": "Friday reconciliation completed. Both inboxes read for the past seven days, Outlook Deleted Items and Junk included: no publisher decision arrived. The Dec 23 ISA Allegory entry for Greystone: Dorian is now in the Ledger. Nothing from Braided Way (status query draft still awaits Robert's choice), Haven Spec, Three-Lobed Burning Eye, PodCastle, or Android Press. Gmail carried no publisher mail. Hoyt judging deadline Dec 1 has passed with no outcome in mail, left untouched as unverified. Calendar ahead: The Timeless Doctors premiere Dec 26, Etsy? Jan 1. The Ledger holds 34 records.",
     "ref": "data/submissions.json; data/activity.json"
-   }
- ],
- "schema_version": 1
+    },
+    {
+      "date": "2026-12-25",
+      "type": "submission-status-query-sent",
+      "actor": "Muse",
+      "summary": "Braided Way status query sent 2026-12-25 at 6:39 PM EST from RRemyMiller@outlook.com to BraidedWay.submissions@gmail.com, subject 'Status query: three poems submitted October 21', verified in Sent Items; asks about the October 21 three-poem packet and the February 12 essay 'On Moral Self-Reliance (What Atheists and Believers Share)'; before sending, Inbox, Junk, and Deleted Items searches found no Braided Way reply. Source: Sent Items verification and no-reply mailbox search. Record braided-way-three-poems updated to submitted, awaiting decision, status query sent 2026-12-25; next action await Laura Weldon's reply and notify Braided Way if any poem is accepted elsewhere; last_verified 2026-12-25, provenance Verified.",
+      "ref": "data/submissions.json: braided-way-three-poems"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "submission-deadline-extended",
+      "actor": "Muse",
+      "summary": "Hoyt Arts Center email received 2026-12-02, found in Junk and read in full 2026-12-25, states Scary Tale Tours deadline extended to 2027-03-31, submissions reviewed and five winners selected in April 2027, Robert's submission already on file, no further action needed. Source: Hoyt Arts Center email. Record heinous-shadows-hoyt updated accordingly, no query needed, five winners at $200 each; last_verified 2026-12-25, provenance Verified.",
+      "ref": "data/submissions.json: heinous-shadows-hoyt"
+    }
+  ],
+  "schema_version": 1
 }
