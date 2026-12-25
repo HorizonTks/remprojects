@@ -420,7 +420,28 @@
    "actor": "Muse (scheduled check)",
    "summary": "Checked the literary Outlook mailbox (RRemyMiller@outlook.com, which holds the 2026-10-21 sent packet from Remy.R.Miller@outlook.com) inbox, Junk, Deleted Items, and Archive, plus robert@horizontks.com inbox, Junk, and Deleted Items, for BraidedWay.submissions@gmail.com, Laura Weldon, and Braided Way: no reply found as of 2026-12-21. Two-month query window is open; status query offered to Robert, awaiting his approval; nothing sent to the journal.",
    "ref": "braided-way-three-poems"
-  }
+  },
+   {
+    "date": "2026-12-25",
+    "type": "submission-added",
+    "actor": "Muse (Friday reconciliation)",
+    "summary": "Greystone: Dorian entered in the ISA Allegory Pitch Competition on 2026-12-23 at Robert's direction, verified from the ISA receipt email read in full in Outlook Deleted Items 2026-12-25: Pitch Entry $0, ISA Registration Code CST-AP4332-0557, materials logline, draft, and video. Added to the Ledger, awaiting the winners announcement on 2027-01-27; the ISA-linked public trailer stays up untouched at least until then.",
+    "ref": "data/submissions.json: greystone-isa-allegory-pitch"
+   },
+   {
+    "date": "2026-12-25",
+    "type": "submittable-reverification",
+    "actor": "Muse (Friday reconciliation)",
+    "summary": "Submittable re-read 2026-12-25: Active 3 (Inheritor at Uncharted, Received; Nearer to the Vast at Image Journal, In-Progress; Remy Miller 5 at The New Yorker, Received), Declined 37, Accepted 0, 40 total. Unchanged since 2026-12-18. Last_verified moved to 2026-12-25 on the three Active records.",
+    "ref": "data/submissions.json"
+   },
+   {
+    "date": "2026-12-25",
+    "type": "friday-reconciliation",
+    "actor": "Muse (Friday reconciliation)",
+    "summary": "Friday reconciliation completed. Both inboxes read for the past seven days, Outlook Deleted Items and Junk included: no publisher decision arrived. The Dec 23 ISA Allegory entry for Greystone: Dorian is now in the Ledger. Nothing from Braided Way (status query draft still awaits Robert's choice), Haven Spec, Three-Lobed Burning Eye, PodCastle, or Android Press. Gmail carried no publisher mail. Hoyt judging deadline Dec 1 has passed with no outcome in mail, left untouched as unverified. Calendar ahead: The Timeless Doctors premiere Dec 26, Etsy? Jan 1. The Ledger holds 34 records.",
+    "ref": "data/submissions.json; data/activity.json"
+   }
  ],
  "schema_version": 1
 }
