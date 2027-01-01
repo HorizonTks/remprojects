@@ -455,6 +455,20 @@
       "actor": "Muse",
       "summary": "Hoyt Arts Center email received 2026-12-02, found in Junk and read in full 2026-12-25, states Scary Tale Tours deadline extended to 2027-03-31, submissions reviewed and five winners selected in April 2027, Robert's submission already on file, no further action needed. Source: Hoyt Arts Center email. Record heinous-shadows-hoyt updated accordingly, no query needed, five winners at $200 each; last_verified 2026-12-25, provenance Verified.",
       "ref": "data/submissions.json: heinous-shadows-hoyt"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "next-action-updated",
+      "actor": "Muse (Friday reconciliation)",
+      "summary": "The Anatomy of Silence: Decomposed (Mythmount Press) let pass at Robert's ruling 2027-01-01 after the Moksha portal was found closed that morning and its guidelines contradicted the call (no simultaneous submissions, decisions by 2027-01-31); nothing was submitted and no account was created. Next planned submission is Story Unlikely on 2027-01-11. Record anatomy-of-silence-bcs next_action and last_verified updated to 2027-01-01. Source: Robert's ruling and the Jan 1 portal rehearsal report.",
+      "ref": "data/submissions.json: anatomy-of-silence-bcs"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "friday-reconciliation",
+      "actor": "Muse (Friday reconciliation)",
+      "summary": "Friday reconciliation completed. Outlook literary inbox, Deleted Items, and Junk, and the Gmail inbox cforel.rem@gmail.com read for the past seven days: no publisher decision arrived. Braided Way status query sent 2026-12-25 still awaits Laura Weldon's reply. Submittable could not be reached 2027-01-01: its Cloudflare human check would not clear in this browser, so the three Active records (Inheritor at Uncharted, Nearer to the Vast at Image Journal, Remy Miller 5 at The New Yorker) were left untouched at last_verified 2026-12-25, not inferred. The nine tracker-reported records no longer carry a 2026-08-14 last_verified; that queue remains cleared. Calendar week ahead: Post LI Article Jan 7, Etsy? Jan 8. The Ledger holds 34 records.",
+      "ref": "data/submissions.json; data/activity.json"
     }
   ],
   "schema_version": 1
